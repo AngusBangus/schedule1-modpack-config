@@ -242,7 +242,7 @@ UseKey = "E"
 PriceMultiplier = 1.0
 TimeMultiplier = 1.0
 WorkersWalk = true
-SupplierStash = "PawnShopWestWall"
+SupplierStash = "BehindThompsonConstruction"
 HandsOn = true
 
 [TobaccoBarn]
