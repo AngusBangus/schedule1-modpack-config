@@ -252,7 +252,7 @@ PriceMultiplier = 1.0
 TimeMultiplier = 1.0
 WorkersWalk = true
 WorkerMessages = true
-SupplierStash = "UnderWestBridge"
+SupplierStash = "BehindCasino"
 HandsOn = true
 
 [Personnel_01_Main]
